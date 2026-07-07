@@ -2,10 +2,13 @@
 
 Small repository for personal setup notes and technical memory snippets.
 
-<!-- BEGIN:PROJECT-DOCS -->
+<!-- PROJECT-DOCS:START -->
 ## Project Docs
 
-- [Docs Index](docs/index.md)
+- [Documentation index](docs/index.md)
+- [Architecture](docs/architecture.md)
+- [Setup](docs/setup.md)
 - [Status](docs/status.md)
 - [Notes](docs/notes.md)
-<!-- END:PROJECT-DOCS -->
+- [Log](docs/log.md)
+<!-- PROJECT-DOCS:END -->
